@@ -1,0 +1,24 @@
+// swift-interface-format-version: 1.0
+// swift-compiler-version: Apple Swift version 6.4.2 effective-5.10 (swiftlang-6.4.2.1.9 clang-2100.4.1.1)
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -language-mode 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name IMLogKit
+// swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.4.2
+import CocoaLumberjack
+import Foundation
+@_exported import IMLogKit
+import SSZipArchive
+import Swift
+import _Concurrency
+import _StringProcessing
+import _SwiftConcurrencyShims
+@objc @_inheritsConvenienceInitializers @_hasMissingDesignatedInitializers @objcMembers final public class IMAppLogger : ObjectiveC::NSObject {
+  @objc public static let shared: IMLogKit::IMAppLogger
+  @objc public static let maxFileSize: Swift::UInt64
+  @objc public static let maxFileCount: Swift::UInt
+  @objc public static let logContext: Swift::Int
+  @objc final public let logsDirectory: Swift::String
+  @objc final public func log(_ message: Swift::String, level: CocoaLumberjack::DDLogLevel = .info, file: Swift::String = #file, function: Swift::String = #function, line: Swift::UInt = #line)
+  @objc @discardableResult
+  final public func archiveLogs(includingFolderAtPath extraFolderPath: Swift::String?) -> Swift::String?
+  @objc final public func archiveLogs(includingFolderAtPath extraFolderPath: Swift::String?, completion: @escaping (_ zipPath: Swift::String?) -> Swift::Void)
+  @objc deinit
+}

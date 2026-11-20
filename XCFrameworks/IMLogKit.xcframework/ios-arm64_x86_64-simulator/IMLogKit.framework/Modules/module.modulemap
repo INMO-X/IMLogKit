@@ -1,0 +1,10 @@
+framework module IMLogKit {
+  umbrella header "IMLogKit.h"
+  export *
+
+  module * { export * }
+}
+
+module IMLogKit.Swift {
+  header "IMLogKit-Swift.h"
+}

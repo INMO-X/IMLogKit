@@ -1,0 +1,606 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "IMLogKit",
+    "printedName": "IMLogKit",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "IMLogKit",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CocoaLumberjack",
+        "printedName": "CocoaLumberjack",
+        "declKind": "Import",
+        "moduleName": "IMLogKit"
+      },
+      {
+        "kind": "Import",
+        "name": "SSZipArchive",
+        "printedName": "SSZipArchive",
+        "declKind": "Import",
+        "moduleName": "IMLogKit"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "IMAppLogger",
+        "printedName": "IMAppLogger",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "shared",
+            "printedName": "shared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "IMAppLogger",
+                "printedName": "IMLogKit.IMAppLogger",
+                "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cpy)shared",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC6sharedACvpZ",
+            "moduleName": "IMLogKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IMAppLogger",
+                    "printedName": "IMLogKit.IMAppLogger",
+                    "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cm)shared",
+                "mangledName": "$s8IMLogKit11IMAppLoggerC6sharedACvgZ",
+                "moduleName": "IMLogKit",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "maxFileSize",
+            "printedName": "maxFileSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt64",
+                "printedName": "Swift.UInt64",
+                "usr": "s:s6UInt64V"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cpy)maxFileSize",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC11maxFileSizes6UInt64VvpZ",
+            "moduleName": "IMLogKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt64",
+                    "printedName": "Swift.UInt64",
+                    "usr": "s:s6UInt64V"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cm)maxFileSize",
+                "mangledName": "$s8IMLogKit11IMAppLoggerC11maxFileSizes6UInt64VvgZ",
+                "moduleName": "IMLogKit",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "maxFileCount",
+            "printedName": "maxFileCount",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cpy)maxFileCount",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC12maxFileCountSuvpZ",
+            "moduleName": "IMLogKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UInt",
+                    "printedName": "Swift.UInt",
+                    "usr": "s:Su"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cm)maxFileCount",
+                "mangledName": "$s8IMLogKit11IMAppLoggerC12maxFileCountSuvgZ",
+                "moduleName": "IMLogKit",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logContext",
+            "printedName": "logContext",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cpy)logContext",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC10logContextSivpZ",
+            "moduleName": "IMLogKit",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(cm)logContext",
+                "mangledName": "$s8IMLogKit11IMAppLoggerC10logContextSivgZ",
+                "moduleName": "IMLogKit",
+                "static": true,
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logsDirectory",
+            "printedName": "logsDirectory",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(py)logsDirectory",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC13logsDirectorySSvp",
+            "moduleName": "IMLogKit",
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(im)logsDirectory",
+                "mangledName": "$s8IMLogKit11IMAppLoggerC13logsDirectorySSvg",
+                "moduleName": "IMLogKit",
+                "implicit": true,
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "log",
+            "printedName": "log(_:level:file:function:line:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "DDLogLevel",
+                "printedName": "CocoaLumberjack.DDLogLevel",
+                "hasDefaultArg": true,
+                "usr": "c:@E@DDLogLevel"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UInt",
+                "printedName": "Swift.UInt",
+                "hasDefaultArg": true,
+                "usr": "s:Su"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(im)log:level:file:function:line:",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC3log_5level4file8function4lineySS_So10DDLogLevelVS2SSutF",
+            "moduleName": "IMLogKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "archiveLogs",
+            "printedName": "archiveLogs(includingFolderAtPath:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(im)archiveLogsIncludingFolderAtPath:",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC11archiveLogs21includingFolderAtPathSSSgAF_tF",
+            "moduleName": "IMLogKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "archiveLogs",
+            "printedName": "archiveLogs(includingFolderAtPath:completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String?) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger(im)archiveLogsIncludingFolderAtPath:completion:",
+            "mangledName": "$s8IMLogKit11IMAppLoggerC11archiveLogs21includingFolderAtPath10completionySSSg_yAGctF",
+            "moduleName": "IMLogKit",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "RawDocComment",
+              "ObjC"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@IMLogKit@objc(cs)IMAppLogger",
+        "mangledName": "$s8IMLogKit11IMAppLoggerC",
+        "moduleName": "IMLogKit",
+        "declAttributes": [
+          "Final",
+          "AccessControl",
+          "ObjCMembers",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "hasMissingDesignatedInitializers": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 885,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 890,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 897,
+      "length": 4,
+      "value": "1024"
+    },
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1023,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1155,
+      "length": 3,
+      "value": "100"
+    },
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 7857,
+      "length": 13,
+      "value": "\"en_US_POSIX\""
+    },
+    {
+      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "kind": "StringLiteral",
+      "offset": 7895,
+      "length": 25,
+      "value": "\"yyyy-MM-dd HH:mm:ss.SSS\""
+    }
+  ]
+}
