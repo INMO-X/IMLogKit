@@ -1,0 +1,35 @@
+PODS:
+  - CocoaLumberjack/Core (3.9.1)
+  - CocoaLumberjack/Swift (3.9.1):
+    - CocoaLumberjack/Core
+  - IMLogKit (0.1.2):
+    - CocoaLumberjack/Swift (= 3.9.1)
+    - SSZipArchive (~> 2.4)
+  - SSZipArchive (2.4.3)
+
+DEPENDENCIES:
+  - IMLogKit (from `https://github.com/INMO-X/IMLogKit.git`, tag `0.1.2`)
+
+SPEC REPOS:
+  trunk:
+    - CocoaLumberjack
+    - SSZipArchive
+
+EXTERNAL SOURCES:
+  IMLogKit:
+    :git: https://github.com/INMO-X/IMLogKit.git
+    :tag: 0.1.2
+
+CHECKOUT OPTIONS:
+  IMLogKit:
+    :git: https://github.com/INMO-X/IMLogKit.git
+    :tag: 0.1.2
+
+SPEC CHECKSUMS:
+  CocoaLumberjack: e4ba3b414dfca8c1916c6303d37f63b3a95134c6
+  IMLogKit: 10550ee06678fbcd0725cdc95c06de24da442df7
+  SSZipArchive: fe6a26b2a54d5a0890f2567b5cc6de5caa600aef
+
+PODFILE CHECKSUM: 0baf1a9e5ca19b24fa94ffe9c92becdf04284832
+
+COCOAPODS: 1.16.2

@@ -554,49 +554,49 @@
   },
   "ConstValues": [
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 885,
       "length": 2,
       "value": "10"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 890,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 897,
       "length": 4,
       "value": "1024"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 1023,
       "length": 1,
       "value": "3"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "IntegerLiteral",
       "offset": 1155,
       "length": 3,
       "value": "100"
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "StringLiteral",
       "offset": 7857,
       "length": 13,
       "value": "\"en_US_POSIX\""
     },
     {
-      "filePath": "\/var\/folders\/z1\/w379z4_n4zg71ltvnq1lr9kw0000gn\/T\/imlogkit-build-XXXX.N2Xd22T8eh\/IMLogKit\/Sources\/IMLogKit\/IMAppLogger.swift",
+      "filePath": "\/var\/folders\/w0\/pm3s3rl502q8c4gn_b4tgk9r0000gp\/T\/imlogkit-build-XXXX.lNMFv9Y46O\/IMLogKit\/Sources\/IMLogKit\/Classes\/IMAppLogger.swift",
       "kind": "StringLiteral",
       "offset": 7895,
       "length": 25,
