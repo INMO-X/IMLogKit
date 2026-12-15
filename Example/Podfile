@@ -3,7 +3,7 @@ use_frameworks! :linkage => :static
 
 target 'IMLogKit_Example' do
   # pod 'IMLogKit', :path => '../'
-  pod 'IMLogKit', :git => 'https://github.com/INMO-X/IMLogKit.git', :tag => '0.1.2'
+  pod 'IMLogKit', :git => 'https://github.com/INMO-X/IMLogKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|

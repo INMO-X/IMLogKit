@@ -1,6 +1,6 @@
 # IMLogKit Example
 
-可运行 Demo，依赖公开仓 tag `0.1.2` 的 IMLogKit 静态库。
+可运行 Demo，依赖公开仓 tag `0.1.5` 的 IMLogKit 静态库。
 
 ```bash
 cd Example

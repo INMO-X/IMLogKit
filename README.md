@@ -20,7 +20,7 @@ platform :ios, '15.0'
 use_frameworks! :linkage => :static
 
 target 'YourApp' do
-  pod 'IMLogKit', :git => 'https://github.com/INMO-X/IMLogKit.git', :tag => '0.1.2'
+  pod 'IMLogKit', :git => 'https://github.com/INMO-X/IMLogKit.git', :tag => '0.1.5'
 end
 
 post_install do |installer|
@@ -49,7 +49,7 @@ IMAppLogger.shared.archiveLogs(includingFolderAtPath: nil) { zipPath in }
 
 ## 示例
 
-[Example/](Example/) 用 tag `0.1.2` 写日志、打包 zip，并显示日志目录和 zip 路径。
+[Example/](Example/) 用 tag `0.1.5` 写日志、打包 zip，并显示日志目录和 zip 路径。
 
 ```bash
 cd Example

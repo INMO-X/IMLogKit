@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'IMLogKit'
-  s.version          = '0.1.2'
+  s.version          = '0.1.5'
   s.summary          = 'INMO X Project App Log Management Kit (static XCFramework)'
   s.description      = <<-DESC
   INMO X 项目独立日志管理库静态二进制：
